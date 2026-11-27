@@ -40,7 +40,7 @@
     <text x="24" y="55">
       Total: <tspan class="stat-highlight">540</tspan> contributions in the last year
       <tspan fill="#4b5563"> • </tspan>
-      Current Streak: <tspan class="stat-highlight">21</tspan> days
+      Current Streak: <tspan class="stat-highlight">0</tspan> days
       <tspan fill="#4b5563"> • </tspan>
       Longest Streak: <tspan class="stat-highlight">42</tspan> days
     </text>
@@ -525,6 +525,7 @@
       <rect x="742.4" y="106.4" width="10" height="10" rx="2" fill="#39d353"><title>30 contributions on 2026-11-24</title></rect>
       <rect x="742.4" y="119.6" width="10" height="10" rx="2" fill="#26a641"><title>11 contributions on 2026-11-25</title></rect>
       <rect x="742.4" y="132.8" width="10" height="10" rx="2" fill="#006d32"><title>5 contributions on 2026-11-26</title></rect>
+      <rect x="742.4" y="146.0" width="10" height="10" rx="2" fill="#161b22"><title>0 contributions on 2026-11-27</title></rect>
     </g>
 
   <!-- Legend -->
