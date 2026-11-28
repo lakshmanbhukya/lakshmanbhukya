@@ -17,9 +17,7 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "stack"
-  ],
+  "hidden": ["stack"],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Lakshman",
@@ -42,7 +40,7 @@
     "items": [
       {
         "icon": "terminal",
-        "label": "I make commits, browse Reddit, and try out open-source tools."
+        "label": "I make commits, browse Reddit, and learn new stuff."
       },
       {
         "icon": "trophy",
@@ -93,10 +91,7 @@
   "projects": {
     "source": "manual",
     "recent": true,
-    "repos": [
-      "AtlasMind",
-      "open-bot-avatars-api"
-    ],
+    "repos": ["AtlasMind", "open-bot-avatars-api"],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
