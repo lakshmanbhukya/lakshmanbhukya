@@ -141,6 +141,41 @@ function linkAboutCard(about) {
   );
 }
 
+function resizeCard(path, originalHeight, height, adjustContent) {
+  const svg = readFileSync(path, "utf8");
+  const viewport = new RegExp(`^(<svg\\b[^>]* height=")${originalHeight}(" viewBox="0 0 \\d+ )${originalHeight}(")`);
+  if (!viewport.test(svg)) return; // A cached render can already be compact.
+
+  const resized = svg.replace(viewport, (_, open, viewBox, close) => (
+    `${open}${height}${viewBox}${height}${close}`
+  ));
+  writeFileSync(path, adjustContent(resized));
+}
+
+function compactCards(socials) {
+  for (const theme of ["light", "dark"]) {
+    resizeCard(`assets/hero-${theme}.svg`, 300, 250, (svg) => svg
+      .replace(/(<rect width="840") height="300"( rx="32")/g, '$1 height="250"$2')
+      .replace("font-size:68px", "font-size:64px")
+      .replace(/(<g clip-path="url\(#card\)">[\s\S]*?<\/g>)([\s\S]+)<\/svg>$/,
+        '$1<g transform="translate(44 0) scale(.833333)">$2</g></svg>'));
+
+    if (socials.items.length && socials.card && socials.variant === "icon") {
+      const icons = socials.items.map((_, index) => index + 1);
+      for (const part of ["l", ...icons, "r"]) {
+        resizeCard(`assets/social-${part}-${theme}.svg`, 96, 72, (svg) => svg
+          .replace(/(<rect[^>]* )height="96"/, '$1height="72"')
+          .replace('transform="translate(4 20)"', 'transform="translate(4 8)"'));
+      }
+    }
+
+    resizeCard(`assets/streak-${theme}.svg`, 214, 184, (svg) => svg
+      .replace(/(<rect width="840") height="214"/, '$1 height="184"')
+      .replace(/(<g class="up"[^>]*><rect x="28" y="86"[\s\S]+)<\/svg>$/,
+        '<g transform="translate(0 -14)">$1</g></svg>'));
+  }
+}
+
 const renderer = process.argv[2];
 if (!renderer)
   throw new Error("Pass the path to the Expressive Profile renderer.");
@@ -162,6 +197,7 @@ try {
   if (useRecent)
     writeFileSync(profilePath, `${JSON.stringify(profile, null, 2)}\n`);
   execFileSync(process.execPath, [renderer], { stdio: "inherit" });
+  compactCards(profile.socials);
   linkAboutCard(profile.about);
   if (profile.hidden.includes("stack")) {
     rmSync("assets/stack-light.svg", { force: true });
