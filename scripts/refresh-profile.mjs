@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, rmSync, writeFileSync } from "node:fs";
 
 function githubJson(args) {
   return JSON.parse(execFileSync("gh", ["api", "--hostname", "github.com", ...args], {
@@ -128,6 +128,10 @@ try {
   execFileSync(process.execPath, [renderer], { stdio: "inherit" });
   linkAboutCard(profile.about);
   if (useRecent) addProjectHeading(profile.projects.repos);
+  if (profile.hidden.includes("stack")) {
+    rmSync("assets/stack-light.svg", { force: true });
+    rmSync("assets/stack-dark.svg", { force: true });
+  }
 } finally {
   if (useRecent) writeFileSync(profilePath, original);
 }
