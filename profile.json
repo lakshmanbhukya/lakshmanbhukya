@@ -91,18 +91,12 @@
   },
   "projects": {
     "source": "manual",
+    "recent": true,
     "repos": [
       "AtlasMind",
-      "omni-demo"
+      "open-bot-avatars-api"
     ],
-    "overrides": {
-      "AtlasMind": {
-        "text": "Turns natural-language questions into MongoDB queries."
-      },
-      "omni-demo": {
-        "text": "A demo of Omni."
-      }
-    },
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },

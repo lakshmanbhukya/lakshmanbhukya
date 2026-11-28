@@ -6,7 +6,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<a href="https://github.com/lakshmanbhukya/AtlasMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-atlasmind-dark.svg"><img src="assets/project-atlasmind-light.svg" width="49%" alt="AtlasMind"></picture></a>&nbsp;<a href="https://github.com/lakshmanbhukya/omni-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-omni-demo-dark.svg"><img src="assets/project-omni-demo-light.svg" width="49%" alt="omni-demo"></picture></a>
+<h2>Recent projects</h2>
+
+<a href="https://github.com/lakshmanbhukya/open-bot-avatars-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-open-bot-avatars-api-dark.svg"><img src="assets/project-open-bot-avatars-api-light.svg" width="49%" alt="open-bot-avatars-api"></picture></a>&nbsp;<a href="https://github.com/lakshmanbhukya/AtlasMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-atlasmind-dark.svg"><img src="assets/project-atlasmind-light.svg" width="49%" alt="AtlasMind"></picture></a>
+
+<p><sub><strong>open-bot-avatars-api</strong> · avatar-api · bot-avatar · nextjs<br><strong>AtlasMind</strong> · ambiguity-resolver · groq-api · rag-pipeline</sub></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
