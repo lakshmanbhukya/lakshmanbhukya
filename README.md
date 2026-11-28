@@ -1,16 +1,13 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Lakshman Bhukya"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Lakshman"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="42.380%" alt=""></picture><a href="https://linkedin.com/in/lakshmanbhukya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="7.619%" alt="linkedin"></picture></a><a href="mailto:lakshmannaikbhukya17@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="7.619%" alt="gmail"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="42.380%" alt=""></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+<a href="https://www.google.com/search?q=Hack-N-Go+MongoDB+AtlasMind+Lakshman+Bhukya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me. 2nd place at Hack-N-Go · Prometheus (solo)"></picture></a>
 
-<h2>Recent projects</h2>
 
 <a href="https://github.com/lakshmanbhukya/open-bot-avatars-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-open-bot-avatars-api-dark.svg"><img src="assets/project-open-bot-avatars-api-light.svg" width="49%" alt="open-bot-avatars-api"></picture></a>&nbsp;<a href="https://github.com/lakshmanbhukya/AtlasMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-atlasmind-dark.svg"><img src="assets/project-atlasmind-light.svg" width="49%" alt="AtlasMind"></picture></a>
-
-<p><sub><strong>open-bot-avatars-api</strong> · avatar-api · bot-avatar · nextjs<br><strong>AtlasMind</strong> · ambiguity-resolver · groq-api · rag-pipeline</sub></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

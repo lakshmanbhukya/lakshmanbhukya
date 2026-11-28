@@ -77,6 +77,39 @@ function addProjectHeading(names) {
   writeFileSync(readmePath, readme.replace(cardRow, cards => `${heading}\n\n${cards}${topicBlock}`));
 }
 
+function linkAboutCard(about) {
+  const item = about.items.at(-1);
+  if (!item?.url) return;
+
+  const url = new URL(item.url);
+  if (url.protocol !== "https:") throw new Error("The About link must use HTTPS.");
+  const escape = text => text.replaceAll("&", "&amp;").replaceAll('"', "&quot;")
+    .replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+
+  const readmePath = "README.md";
+  const readme = readFileSync(readmePath, "utf8");
+  const aboutPicture = /^<picture>[^\r\n]*src="assets\/about-light\.svg"[^\r\n]*<\/picture>$/m;
+  const picture = readme.match(aboutPicture)?.[0];
+  if (!picture) return; // The About block is hidden or the cached README already has the link.
+
+  // Use one linked image so GitHub renders the About background without a seam.
+  for (const theme of ["light", "dark"]) {
+    const sourcePath = `assets/about-${theme}.svg`;
+    const source = readFileSync(sourcePath, "utf8");
+    const row = [...source.matchAll(/<rect x="(\d+)" y="(\d+)" width="(\d+)" height="(\d+)"/g)].at(-1);
+    const [, rowLeft, rowTop, rowWidth, rowHeight] = row.map(Number);
+    const x = rowLeft + rowWidth - 34;
+    const y = rowTop + rowHeight / 2;
+    const fill = [...source.matchAll(/<text[^>]* fill="(#[a-f\d]{6})"/gi)].at(-1)[1];
+    const arrow = `<path d="M${x} ${y + 6}l12 -12m-8 0h8v8" fill="none" stroke="${fill}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    writeFileSync(sourcePath, source.replace(/<\/g><\/svg>$/, `${arrow}</g></svg>`));
+  }
+
+  const linkPicture = picture.replace(/alt="[^"]*"/, () => `alt="${escape(`${about.title}. ${item.label}`)}"`);
+  writeFileSync(readmePath, readme.replace(aboutPicture,
+    () => `<a href="${escape(url.href)}">${linkPicture}</a>`));
+}
+
 const renderer = process.argv[2];
 if (!renderer) throw new Error("Pass the path to the Expressive Profile renderer.");
 
@@ -93,6 +126,7 @@ if (useRecent) {
 try {
   if (useRecent) writeFileSync(profilePath, `${JSON.stringify(profile, null, 2)}\n`);
   execFileSync(process.execPath, [renderer], { stdio: "inherit" });
+  linkAboutCard(profile.about);
   if (useRecent) addProjectHeading(profile.projects.repos);
 } finally {
   if (useRecent) writeFileSync(profilePath, original);

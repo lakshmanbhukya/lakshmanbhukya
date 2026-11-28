@@ -22,18 +22,18 @@
   ],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Lakshman Bhukya",
-    "subtitle": "Full-Stack Builder • AI Explorer",
+    "name": "Lakshman",
+    "subtitle": "I'm 21 and usually at my laptop.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "terminal",
-        "label": "AI Agents"
+        "icon": "music_note",
+        "label": "Music on"
       },
       {
-        "icon": "code",
-        "label": "Full Stack"
+        "icon": "favorite",
+        "label": "Asta fan"
       }
     ]
   },
@@ -41,12 +41,13 @@
     "title": "About me",
     "items": [
       {
-        "icon": "deployed_code",
-        "label": "Building AI agents and RAG workflows"
+        "icon": "terminal",
+        "label": "I make commits, browse Reddit, and try out open-source tools."
       },
       {
-        "icon": "code",
-        "label": "Building full-stack apps with MERN"
+        "icon": "trophy",
+        "label": "2nd place at Hack-N-Go · Prometheus (solo)",
+        "url": "https://www.google.com/search?q=Hack-N-Go+MongoDB+AtlasMind+Lakshman+Bhukya"
       }
     ]
   },
