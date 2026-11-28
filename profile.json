@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "login": "lakshmanbhukya",
+  "seed": "#4285F4",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "stack"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Lakshman Bhukya",
+    "subtitle": "Full-Stack Builder • AI Explorer",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "terminal",
+        "label": "AI Agents"
+      },
+      {
+        "icon": "code",
+        "label": "Full Stack"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "deployed_code",
+        "label": "Building AI agents and RAG workflows"
+      },
+      {
+        "icon": "code",
+        "label": "Building full-stack apps with MERN"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "AtlasMind",
+      "omni-demo"
+    ],
+    "overrides": {
+      "AtlasMind": {
+        "text": "Turns natural-language questions into MongoDB queries."
+      },
+      "omni-demo": {
+        "text": "A demo of Omni."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "day(s)"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:linkedin",
+        "url": "https://linkedin.com/in/lakshmanbhukya"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:lakshmannaikbhukya17@gmail.com"
+      }
+    ],
+    "variant": "icon",
+    "fill": "brand",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
