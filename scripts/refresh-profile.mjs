@@ -85,29 +85,6 @@ function recentProjects(login, fallback) {
   return [...selected];
 }
 
-function addProjectHeading(names) {
-  const readmePath = "README.md";
-  const readme = readFileSync(readmePath, "utf8");
-  const cardRow =
-    /^<a href="[^"]+"><picture><source[^>]*srcset="assets\/project-[^\r\n]*$/m;
-  if (readme.includes(heading) || !cardRow.test(readme)) return;
-
-  const { all } = JSON.parse(readFileSync(".profile/data.json", "utf8"));
-  const topicRows = names.flatMap((name) => {
-    const topics = all.find((repo) => repo.name === name)?.topics ?? [];
-    const featured = topics
-      .filter((topic) => /^[a-z0-9-]+$/.test(topic))
-      .slice(0, 3);
-    return featured.length
-      ? [`<strong>${name}</strong> · ${featured.join(" · ")}`]
-      : [];
-  });
-  writeFileSync(
-    readmePath,
-    readme.replace(cardRow, (cards) => `${heading}\n\n${cards}`),
-  );
-}
-
 function linkAboutCard(about) {
   const item = about.items.at(-1);
   if (!item?.url) return;
@@ -186,7 +163,6 @@ try {
     writeFileSync(profilePath, `${JSON.stringify(profile, null, 2)}\n`);
   execFileSync(process.execPath, [renderer], { stdio: "inherit" });
   linkAboutCard(profile.about);
-  if (useRecent) addProjectHeading(profile.projects.repos);
   if (profile.hidden.includes("stack")) {
     rmSync("assets/stack-light.svg", { force: true });
     rmSync("assets/stack-dark.svg", { force: true });
