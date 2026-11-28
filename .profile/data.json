@@ -1,10 +1,39 @@
 {
- "key": "33e33bb1",
+ "key": "82b0f3c3",
  "stars": 41,
- "contributions": 549,
+ "contributions": 555,
  "repos": 59,
  "followers": 18,
- "languages": [],
+ "languages": [
+  [
+   "JavaScript",
+   2947193
+  ],
+  [
+   "TypeScript",
+   2003504
+  ],
+  [
+   "CSS",
+   409394
+  ],
+  [
+   "HTML",
+   240808
+  ],
+  [
+   "Java",
+   185993
+  ],
+  [
+   "Swift",
+   158621
+  ],
+  [
+   "Python",
+   51848
+  ]
+ ],
  "days": [
   [
    {
@@ -112,7 +141,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 13,
     "day": 28,
     "today": true
    }
@@ -122,8 +151,7 @@
   "current": 23,
   "longest": 42
  },
- "pins": [],
- "all": [
+ "pins": [
   {
    "name": "AtlasMind",
    "url": "https://github.com/lakshmanbhukya/AtlasMind",
@@ -132,239 +160,132 @@
    "stars": 3,
    "language": "JavaScript",
    "topics": [
+    "text-to-mql",
+    "voice-to-mql",
     "ambiguity-resolver",
     "groq-api",
-    "rag-pipeline",
-    "text-to-mql",
-    "voice-to-mql"
+    "rag-pipeline"
    ]
   },
   {
-   "name": "Beginner-Spring-Boot",
-   "url": "https://github.com/lakshmanbhukya/Beginner-Spring-Boot",
-   "text": "This repository contains simple Spring Boot projects designed for beginners to learn and practice essential concepts like REST APIs, CLI applications, database integration, and external API consumption. Each project focuses on a specific skill set to help you get comfortable with Spring Boot development.",
+   "name": "QuickLink",
+   "url": "https://github.com/lakshmanbhukya/QuickLink",
+   "text": "High-performance URL shortener built with Spring Boot, Redis caching, and automated cron evictions.",
    "fork": false,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "build-rag",
-   "url": "https://github.com/lakshmanbhukya/build-rag",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "BuildMedic",
-   "url": "https://github.com/lakshmanbhukya/BuildMedic",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "calorie-burned-prediction",
-   "url": "https://github.com/lakshmanbhukya/calorie-burned-prediction",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "campus-resource-client",
-   "url": "https://github.com/lakshmanbhukya/campus-resource-client",
-   "text": "",
-   "fork": true,
-   "stars": 0,
+   "stars": 3,
    "language": "JavaScript",
    "topics": [
-    "kombai",
-    "react-router-dom",
-    "reactjs",
-    "shadcn-ui",
-    "tailwindcss"
-   ]
-  },
-  {
-   "name": "campus-resource-server",
-   "url": "https://github.com/lakshmanbhukya/campus-resource-server",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "docker",
-    "express-js",
-    "github-actions",
-    "jest",
-    "middleware",
-    "mongodb"
-   ]
-  },
-  {
-   "name": "Coded-pad",
-   "url": "https://github.com/lakshmanbhukya/Coded-pad",
-   "text": "A web-based notepad application where users can create and access notes using a unique access code. Notes can optionally be protected with a password.",
-   "fork": false,
-   "stars": 2,
-   "language": "Java",
-   "topics": [
-    "java",
-    "mysql",
-    "servlet-jsp"
-   ]
-  },
-  {
-   "name": "Cognizant_DN_5.0_Deep_Skilling",
-   "url": "https://github.com/lakshmanbhukya/Cognizant_DN_5.0_Deep_Skilling",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Java",
-   "topics": [
-    "api-gateway",
-    "application-context",
-    "cognizant",
-    "datastructures-algorithms",
-    "deepskilling",
-    "design-patterns",
-    "eureka-client",
-    "eureka-server",
-    "eureka-service-discovery",
-    "hibernate-jpa",
-    "java",
-    "junit",
+    "base62",
+    "neon-postgres",
+    "redirect",
+    "spring-boot",
+    "url-shortener",
+    "indexing",
+    "qr-code",
     "jwt-authentication",
-    "jwt-filter",
-    "microservices",
-    "mockito",
-    "plsql",
-    "react",
-    "securityfilterchain",
-    "springboot"
+    "redis",
+    "reactjs"
    ]
   },
   {
-   "name": "Connecto",
-   "url": "https://github.com/lakshmanbhukya/Connecto",
-   "text": "",
+   "name": "open-bot-avatars-api",
+   "url": "https://github.com/lakshmanbhukya/open-bot-avatars-api",
+   "text": "Open-source bot avatar API with 41 designs, transparent PNGs, SVG support, repeatable seeds, and a live editor for colors, moods, and animation.",
    "fork": false,
    "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "avatar-api",
+    "bot-avatar",
+    "nextjs",
+    "open-source",
+    "profile"
+   ]
+  },
+  {
+   "name": "my-skills",
+   "url": "https://github.com/lakshmanbhukya/my-skills",
+   "text": "A collection of custom Agent skills and more",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "react",
+    "canvas-to-react",
+    "kombai"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "sih25034-server",
+   "url": "https://github.com/lakshmanbhukya/sih25034-server",
+   "text": "",
+   "fork": false,
+   "stars": 7,
    "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "CryptoHub",
-   "url": "https://github.com/lakshmanbhukya/CryptoHub",
-   "text": "CryptoHub is a modern crypto tracking platform that lets users explore real-time cryptocurrency prices, view detailed coin analytics, and stay updated with market trends. With a simple and intuitive interface, CryptoHub makes it easy for beginners and traders to track their favorite coins, compare data, and make informed decisions.",
-   "fork": true,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "daytona",
-   "url": "https://github.com/lakshmanbhukya/daytona",
-   "text": "Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code",
-   "fork": true,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "DevConnect",
-   "url": "https://github.com/lakshmanbhukya/DevConnect",
+   "name": "sih25034-client",
+   "url": "https://github.com/lakshmanbhukya/sih25034-client",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 6,
    "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "e-commerce",
-   "url": "https://github.com/lakshmanbhukya/e-commerce",
-   "text": "",
+   "name": "QuickLink",
+   "url": "https://github.com/lakshmanbhukya/QuickLink",
+   "text": "High-performance URL shortener built with Spring Boot, Redis caching, and automated cron evictions.",
    "fork": false,
-   "stars": 0,
+   "stars": 3,
    "language": "JavaScript",
-   "topics": []
+   "topics": [
+    "base62",
+    "neon-postgres",
+    "redirect",
+    "spring-boot",
+    "url-shortener",
+    "indexing",
+    "qr-code",
+    "jwt-authentication",
+    "redis",
+    "reactjs"
+   ]
   },
   {
-   "name": "Eventica",
-   "url": "https://github.com/lakshmanbhukya/Eventica",
-   "text": "Welcome to Eventica, an ultimate guide to the dynamic and diverse events in Bangalore. As the heart of India's tech and cultural hub, Eventica is dedicated to bridging the gap between event organizers and eager participants, creating a vibrant community.",
-   "fork": true,
-   "stars": 0,
-   "language": null,
-   "topics": []
+   "name": "Portfolio",
+   "url": "https://github.com/lakshmanbhukya/Portfolio",
+   "text": "Personal portfolio website built with a NeoBrutalist UI system, modular Vite architecture, Tailwind CSS, and integrated GitHub stats.",
+   "fork": false,
+   "stars": 3,
+   "language": "HTML",
+   "topics": [
+    "github-pages",
+    "html-css-javascript",
+    "neo-brutalism",
+    "portfolio-website"
+   ]
   },
   {
-   "name": "fsd-project-s2",
-   "url": "https://github.com/lakshmanbhukya/fsd-project-s2",
-   "text": "",
-   "fork": true,
-   "stars": 0,
+   "name": "AtlasMind",
+   "url": "https://github.com/lakshmanbhukya/AtlasMind",
+   "text": "AtlasMind is a Natural Language to Mql Generation specially for MongoDb, Built with the help of Groq LPU for model Calling",
+   "fork": false,
+   "stars": 3,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "GearGuard",
-   "url": "https://github.com/lakshmanbhukya/GearGuard",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "GitDemo",
-   "url": "https://github.com/lakshmanbhukya/GitDemo",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "internship_recommender",
-   "url": "https://github.com/lakshmanbhukya/internship_recommender",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Inventory-Billing-Management-System",
-   "url": "https://github.com/lakshmanbhukya/Inventory-Billing-Management-System",
-   "text": "A comprehensive, modern inventory and billing management system designed for small to medium-sized businesses. Built with a powerful tech stack including Next.js 15, Node.js, Express, and MongoDB, this system provides a complete solution for managing products, customers, vendors, transactions, and generating insightful reports.",
-   "fork": true,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "JavaScript",
-   "url": "https://github.com/lakshmanbhukya/JavaScript",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "know_mcp",
-   "url": "https://github.com/lakshmanbhukya/know_mcp",
-   "text": "",
-   "fork": false,
-   "stars": 2,
-   "language": "Python",
-   "topics": []
+   "topics": [
+    "text-to-mql",
+    "voice-to-mql",
+    "ambiguity-resolver",
+    "groq-api",
+    "rag-pipeline"
+   ]
   },
   {
    "name": "lakshmanbhukya",
@@ -381,30 +302,63 @@
    ]
   },
   {
-   "name": "learn-express",
-   "url": "https://github.com/lakshmanbhukya/learn-express",
+   "name": "Coded-pad",
+   "url": "https://github.com/lakshmanbhukya/Coded-pad",
+   "text": "A web-based notepad application where users can create and access notes using a unique access code. Notes can optionally be protected with a password.",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": [
+    "java",
+    "mysql",
+    "servlet-jsp"
+   ]
+  },
+  {
+   "name": "know_mcp",
+   "url": "https://github.com/lakshmanbhukya/know_mcp",
    "text": "",
    "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
+   "stars": 2,
+   "language": "Python",
    "topics": []
   },
   {
-   "name": "learn-firebase",
-   "url": "https://github.com/lakshmanbhukya/learn-firebase",
+   "name": "Sentinel-EV",
+   "url": "https://github.com/lakshmanbhukya/Sentinel-EV",
    "text": "",
    "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
+   "stars": 2,
+   "language": "TypeScript",
    "topics": []
   },
   {
-   "name": "learn-react",
-   "url": "https://github.com/lakshmanbhukya/learn-react",
+   "name": "Cognizant_DN_5.0_Deep_Skilling",
+   "url": "https://github.com/lakshmanbhukya/Cognizant_DN_5.0_Deep_Skilling",
    "text": "",
    "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
+   "stars": 1,
+   "language": "Java",
+   "topics": [
+    "deepskilling",
+    "design-patterns",
+    "hibernate-jpa",
+    "java",
+    "junit",
+    "mockito",
+    "plsql",
+    "springboot",
+    "datastructures-algorithms",
+    "cognizant"
+   ]
+  },
+  {
+   "name": "Scraply-REST",
+   "url": "https://github.com/lakshmanbhukya/Scraply-REST",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
    "topics": []
   },
   {
@@ -417,6 +371,105 @@
    "topics": []
   },
   {
+   "name": "omni-demo",
+   "url": "https://github.com/lakshmanbhukya/omni-demo",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "BuildMedic",
+   "url": "https://github.com/lakshmanbhukya/BuildMedic",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Memori",
+   "url": "https://github.com/lakshmanbhukya/Memori",
+   "text": "SQL Native Memory Layer for LLMs, AI Agents & Multi-Agent Systems",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "daytona",
+   "url": "https://github.com/lakshmanbhukya/daytona",
+   "text": "Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Inventory-Billing-Management-System",
+   "url": "https://github.com/lakshmanbhukya/Inventory-Billing-Management-System",
+   "text": "A comprehensive, modern inventory and billing management system designed for small to medium-sized businesses. Built with a powerful tech stack including Next.js 15, Node.js, Express, and MongoDB, this system provides a complete solution for managing products, customers, vendors, transactions, and generating insightful reports.",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "OpenMindWell",
+   "url": "https://github.com/lakshmanbhukya/OpenMindWell",
+   "text": "AI-powered mental health support platform with anonymous chat, crisis detection, and peer support - Self-hosted & open source by Team ZenYukti",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "CryptoHub",
+   "url": "https://github.com/lakshmanbhukya/CryptoHub",
+   "text": "CryptoHub is a modern crypto tracking platform that lets users explore real-time cryptocurrency prices, view detailed coin analytics, and stay updated with market trends. With a simple and intuitive interface, CryptoHub makes it easy for beginners and traders to track their favorite coins, compare data, and make informed decisions.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "WallGodds-Web",
+   "url": "https://github.com/lakshmanbhukya/WallGodds-Web",
+   "text": "A modern wallpaper website offering high-quality wallpapers for mobile, tablet, and desktop devices. Features include user uploads, categorization, and profile management.",
+   "fork": true,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "build-rag",
+   "url": "https://github.com/lakshmanbhukya/build-rag",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "internship_recommender",
+   "url": "https://github.com/lakshmanbhukya/internship_recommender",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Threadly---A-Hackthon-Project",
+   "url": "https://github.com/lakshmanbhukya/Threadly---A-Hackthon-Project",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "learn-websockets",
    "url": "https://github.com/lakshmanbhukya/learn-websockets",
    "text": "",
@@ -424,6 +477,39 @@
    "stars": 1,
    "language": "HTML",
    "topics": []
+  },
+  {
+   "name": "ReWear-A-Hackthon-Project",
+   "url": "https://github.com/lakshmanbhukya/ReWear-A-Hackthon-Project",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "supabase_mcp",
+   "url": "https://github.com/lakshmanbhukya/supabase_mcp",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "open-bot-avatars-api",
+   "url": "https://github.com/lakshmanbhukya/open-bot-avatars-api",
+   "text": "Open-source bot avatar API with 41 designs, transparent PNGs, SVG support, repeatable seeds, and a live editor for colors, moods, and animation.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "avatar-api",
+    "bot-avatar",
+    "nextjs",
+    "open-source",
+    "profile"
+   ]
   },
   {
    "name": "leetcode-company-wise-problems",
@@ -435,21 +521,12 @@
    "topics": []
   },
   {
-   "name": "mediconect",
-   "url": "https://github.com/lakshmanbhukya/mediconect",
-   "text": "",
+   "name": "skills",
+   "url": "https://github.com/lakshmanbhukya/skills",
+   "text": "Skills for Real Engineers. Straight from my .agents directory.",
    "fork": true,
    "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "Memori",
-   "url": "https://github.com/lakshmanbhukya/Memori",
-   "text": "SQL Native Memory Layer for LLMs, AI Agents & Multi-Agent Systems",
-   "fork": true,
-   "stars": 1,
-   "language": null,
+   "language": "Shell",
    "topics": []
   },
   {
@@ -469,15 +546,6 @@
    ]
   },
   {
-   "name": "movie_magic",
-   "url": "https://github.com/lakshmanbhukya/movie_magic",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
    "name": "my-skills",
    "url": "https://github.com/lakshmanbhukya/my-skills",
    "text": "A collection of custom Agent skills and more",
@@ -486,43 +554,19 @@
    "language": null,
    "topics": [
     "agent-skills",
-    "canvas-to-react",
     "claude-code",
     "claude-code-plugin",
-    "kombai",
-    "react"
+    "react",
+    "canvas-to-react",
+    "kombai"
    ]
   },
   {
-   "name": "omni-demo",
-   "url": "https://github.com/lakshmanbhukya/omni-demo",
+   "name": "GitDemo",
+   "url": "https://github.com/lakshmanbhukya/GitDemo",
    "text": "",
    "fork": false,
-   "stars": 1,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "open-bot-avatars-api",
-   "url": "https://github.com/lakshmanbhukya/open-bot-avatars-api",
-   "text": "Open-source bot avatar API with 41 designs, transparent PNGs, SVG support, repeatable seeds, and a live editor for colors, moods, and animation.",
-   "fork": false,
    "stars": 0,
-   "language": "TypeScript",
-   "topics": [
-    "avatar-api",
-    "bot-avatar",
-    "nextjs",
-    "open-source",
-    "profile"
-   ]
-  },
-  {
-   "name": "OpenMindWell",
-   "url": "https://github.com/lakshmanbhukya/OpenMindWell",
-   "text": "AI-powered mental health support platform with anonymous chat, crisis detection, and peer support - Self-hosted & open source by Team ZenYukti",
-   "fork": true,
-   "stars": 1,
    "language": null,
    "topics": []
   },
@@ -536,18 +580,58 @@
    "topics": []
   },
   {
-   "name": "Portfolio",
-   "url": "https://github.com/lakshmanbhukya/Portfolio",
-   "text": "Personal portfolio website built with a NeoBrutalist UI system, modular Vite architecture, Tailwind CSS, and integrated GitHub stats.",
+   "name": "Eventica",
+   "url": "https://github.com/lakshmanbhukya/Eventica",
+   "text": "Welcome to Eventica, an ultimate guide to the dynamic and diverse events in Bangalore. As the heart of India's tech and cultural hub, Eventica is dedicated to bridging the gap between event organizers and eager participants, creating a vibrant community.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "movie_magic",
+   "url": "https://github.com/lakshmanbhukya/movie_magic",
+   "text": "",
    "fork": false,
-   "stars": 3,
+   "stars": 0,
    "language": "HTML",
-   "topics": [
-    "github-pages",
-    "html-css-javascript",
-    "neo-brutalism",
-    "portfolio-website"
-   ]
+   "topics": []
+  },
+  {
+   "name": "GearGuard",
+   "url": "https://github.com/lakshmanbhukya/GearGuard",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mediconect",
+   "url": "https://github.com/lakshmanbhukya/mediconect",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Connecto",
+   "url": "https://github.com/lakshmanbhukya/Connecto",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "fsd-project-s2",
+   "url": "https://github.com/lakshmanbhukya/fsd-project-s2",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "portfolio-website-project",
@@ -559,29 +643,66 @@
    "topics": []
   },
   {
-   "name": "QuickLink",
-   "url": "https://github.com/lakshmanbhukya/QuickLink",
-   "text": "High-performance URL shortener built with Spring Boot, Redis caching, and automated cron evictions.",
-   "fork": false,
-   "stars": 3,
+   "name": "campus-resource-server",
+   "url": "https://github.com/lakshmanbhukya/campus-resource-server",
+   "text": "",
+   "fork": true,
+   "stars": 0,
    "language": "JavaScript",
    "topics": [
-    "base62",
-    "indexing",
-    "jwt-authentication",
-    "neon-postgres",
-    "qr-code",
-    "reactjs",
-    "redirect",
-    "redis",
-    "spring-boot",
-    "url-shortener",
-    "webapp"
+    "docker",
+    "express-js",
+    "github-actions",
+    "jest",
+    "middleware",
+    "mongodb"
    ]
   },
   {
-   "name": "react-form-validation",
-   "url": "https://github.com/lakshmanbhukya/react-form-validation",
+   "name": "campus-resource-client",
+   "url": "https://github.com/lakshmanbhukya/campus-resource-client",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "react-router-dom",
+    "reactjs",
+    "kombai",
+    "shadcn-ui",
+    "tailwindcss"
+   ]
+  },
+  {
+   "name": "calorie-burned-prediction",
+   "url": "https://github.com/lakshmanbhukya/calorie-burned-prediction",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "e-commerce",
+   "url": "https://github.com/lakshmanbhukya/e-commerce",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "spotify-clone",
+   "url": "https://github.com/lakshmanbhukya/spotify-clone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "DevConnect",
+   "url": "https://github.com/lakshmanbhukya/DevConnect",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -607,62 +728,8 @@
    "topics": []
   },
   {
-   "name": "ReWear-A-Hackthon-Project",
-   "url": "https://github.com/lakshmanbhukya/ReWear-A-Hackthon-Project",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Scraply-REST",
-   "url": "https://github.com/lakshmanbhukya/Scraply-REST",
-   "text": "",
-   "fork": true,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "Sentinel-EV",
-   "url": "https://github.com/lakshmanbhukya/Sentinel-EV",
-   "text": "",
-   "fork": false,
-   "stars": 2,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "sih25034-client",
-   "url": "https://github.com/lakshmanbhukya/sih25034-client",
-   "text": "",
-   "fork": false,
-   "stars": 6,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "sih25034-server",
-   "url": "https://github.com/lakshmanbhukya/sih25034-server",
-   "text": "",
-   "fork": false,
-   "stars": 7,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "skills",
-   "url": "https://github.com/lakshmanbhukya/skills",
-   "text": "Skills for Real Engineers. Straight from my .agents directory.",
-   "fork": true,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "spotify-clone",
-   "url": "https://github.com/lakshmanbhukya/spotify-clone",
+   "name": "react-form-validation",
+   "url": "https://github.com/lakshmanbhukya/react-form-validation",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -670,54 +737,45 @@
    "topics": []
   },
   {
-   "name": "supabase_mcp",
-   "url": "https://github.com/lakshmanbhukya/supabase_mcp",
+   "name": "learn-express",
+   "url": "https://github.com/lakshmanbhukya/learn-express",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "Threadly---A-Hackthon-Project",
-   "url": "https://github.com/lakshmanbhukya/Threadly---A-Hackthon-Project",
+   "name": "learn-firebase",
+   "url": "https://github.com/lakshmanbhukya/learn-firebase",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "WallGodds-Web",
-   "url": "https://github.com/lakshmanbhukya/WallGodds-Web",
-   "text": "A modern wallpaper website offering high-quality wallpapers for mobile, tablet, and desktop devices. Features include user uploads, categorization, and profile management.",
-   "fork": true,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "wed-development-1",
-   "url": "https://github.com/lakshmanbhukya/wed-development-1",
-   "text": "Task-01 Responsive Landing Page",
+   "name": "JavaScript",
+   "url": "https://github.com/lakshmanbhukya/JavaScript",
+   "text": "",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "wed-development-2",
-   "url": "https://github.com/lakshmanbhukya/wed-development-2",
-   "text": "Tast-02 : Stopwatch web application",
+   "name": "learn-react",
+   "url": "https://github.com/lakshmanbhukya/learn-react",
+   "text": "",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "wed-development-3",
-   "url": "https://github.com/lakshmanbhukya/wed-development-3",
-   "text": "Task-03 Tic-Tac-Toe Web application",
+   "name": "wed-development-5",
+   "url": "https://github.com/lakshmanbhukya/wed-development-5",
+   "text": "Task-05 : Weather App using a Weather-API",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -733,12 +791,39 @@
    "topics": []
   },
   {
-   "name": "wed-development-5",
-   "url": "https://github.com/lakshmanbhukya/wed-development-5",
-   "text": "Task-05 : Weather App using a Weather-API",
+   "name": "wed-development-3",
+   "url": "https://github.com/lakshmanbhukya/wed-development-3",
+   "text": "Task-03 Tic-Tac-Toe Web application",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "wed-development-2",
+   "url": "https://github.com/lakshmanbhukya/wed-development-2",
+   "text": "Tast-02 : Stopwatch web application",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "wed-development-1",
+   "url": "https://github.com/lakshmanbhukya/wed-development-1",
+   "text": "Task-01 Responsive Landing Page",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Beginner-Spring-Boot",
+   "url": "https://github.com/lakshmanbhukya/Beginner-Spring-Boot",
+   "text": "This repository contains simple Spring Boot projects designed for beginners to learn and practice essential concepts like REST APIs, CLI applications, database integration, and external API consumption. Each project focuses on a specific skill set to help you get comfortable with Spring Boot development.",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   }
  ]
