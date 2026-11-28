@@ -2,12 +2,14 @@ import { execFileSync } from "node:child_process";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 
 function githubJson(args) {
-  return JSON.parse(execFileSync("gh", ["api", "--hostname", "github.com", ...args], {
-    encoding: "utf8",
-    timeout: 30_000,
-    maxBuffer: 8 * 1024 * 1024,
-    stdio: ["ignore", "pipe", "inherit"],
-  }));
+  return JSON.parse(
+    execFileSync("gh", ["api", "--hostname", "github.com", ...args], {
+      encoding: "utf8",
+      timeout: 30_000,
+      maxBuffer: 8 * 1024 * 1024,
+      stdio: ["ignore", "pipe", "inherit"],
+    }),
+  );
 }
 
 function recentProjects(login, fallback) {
@@ -22,29 +24,52 @@ function recentProjects(login, fallback) {
       }
     }
   `;
-  const { data } = githubJson(["graphql", "-f", `query=${query}`, "-f", `login=${login}`]);
-  const eligible = new Map(data.user.repositories.nodes
-    .filter(repo => !repo.isArchived && repo.name.toLowerCase() !== login)
-    .map(repo => [repo.name.toLowerCase(), repo.name]));
+  const { data } = githubJson([
+    "graphql",
+    "-f",
+    `query=${query}`,
+    "-f",
+    `login=${login}`,
+  ]);
+  const eligible = new Map(
+    data.user.repositories.nodes
+      .filter((repo) => !repo.isArchived && repo.name.toLowerCase() !== login)
+      .map((repo) => [repo.name.toLowerCase(), repo.name]),
+  );
   const selected = new Set();
   const pageSize = 100;
 
   // GitHub Search returns at most 1,000 hits per query.
   for (let page = 1; page <= 10; page++) {
     const result = githubJson([
-      "--method", "GET", "search/commits",
-      "-f", `q=author:${login} user:${login} is:public`,
-      "-f", "sort=author-date", "-f", "order=desc",
-      "-F", `per_page=${pageSize}`, "-F", `page=${page}`,
+      "--method",
+      "GET",
+      "search/commits",
+      "-f",
+      `q=author:${login} user:${login} is:public`,
+      "-f",
+      "sort=author-date",
+      "-f",
+      "order=desc",
+      "-F",
+      `per_page=${pageSize}`,
+      "-F",
+      `page=${page}`,
     ]);
     if (result.incomplete_results) {
-      throw new Error("GitHub returned incomplete commit results. The published profile was preserved.");
+      throw new Error(
+        "GitHub returned incomplete commit results. The published profile was preserved.",
+      );
     }
 
     for (const { author, repository } of result.items) {
       const name = eligible.get(repository.name.toLowerCase());
-      if (name && !repository.private && repository.owner.login.toLowerCase() === login
-          && author?.login.toLowerCase() === login) {
+      if (
+        name &&
+        !repository.private &&
+        repository.owner.login.toLowerCase() === login &&
+        author?.login.toLowerCase() === login
+      ) {
         selected.add(name);
         if (selected.size === 2) return [...selected];
       }
@@ -63,18 +88,24 @@ function recentProjects(login, fallback) {
 function addProjectHeading(names) {
   const readmePath = "README.md";
   const readme = readFileSync(readmePath, "utf8");
-  const heading = "<h2>Recent projects</h2>";
-  const cardRow = /^<a href="[^"]+"><picture><source[^>]*srcset="assets\/project-[^\r\n]*$/m;
+  const cardRow =
+    /^<a href="[^"]+"><picture><source[^>]*srcset="assets\/project-[^\r\n]*$/m;
   if (readme.includes(heading) || !cardRow.test(readme)) return;
 
   const { all } = JSON.parse(readFileSync(".profile/data.json", "utf8"));
-  const topicRows = names.flatMap(name => {
-    const topics = all.find(repo => repo.name === name)?.topics ?? [];
-    const featured = topics.filter(topic => /^[a-z0-9-]+$/.test(topic)).slice(0, 3);
-    return featured.length ? [`<strong>${name}</strong> · ${featured.join(" · ")}`] : [];
+  const topicRows = names.flatMap((name) => {
+    const topics = all.find((repo) => repo.name === name)?.topics ?? [];
+    const featured = topics
+      .filter((topic) => /^[a-z0-9-]+$/.test(topic))
+      .slice(0, 3);
+    return featured.length
+      ? [`<strong>${name}</strong> · ${featured.join(" · ")}`]
+      : [];
   });
-  const topicBlock = topicRows.length ? `\n\n<p><sub>${topicRows.join("<br>")}</sub></p>` : "";
-  writeFileSync(readmePath, readme.replace(cardRow, cards => `${heading}\n\n${cards}${topicBlock}`));
+  writeFileSync(
+    readmePath,
+    readme.replace(cardRow, (cards) => `${heading}\n\n${cards}`),
+  );
 }
 
 function linkAboutCard(about) {
@@ -82,13 +113,19 @@ function linkAboutCard(about) {
   if (!item?.url) return;
 
   const url = new URL(item.url);
-  if (url.protocol !== "https:") throw new Error("The About link must use HTTPS.");
-  const escape = text => text.replaceAll("&", "&amp;").replaceAll('"', "&quot;")
-    .replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  if (url.protocol !== "https:")
+    throw new Error("The About link must use HTTPS.");
+  const escape = (text) =>
+    text
+      .replaceAll("&", "&amp;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;");
 
   const readmePath = "README.md";
   const readme = readFileSync(readmePath, "utf8");
-  const aboutPicture = /^<picture>[^\r\n]*src="assets\/about-light\.svg"[^\r\n]*<\/picture>$/m;
+  const aboutPicture =
+    /^<picture>[^\r\n]*src="assets\/about-light\.svg"[^\r\n]*<\/picture>$/m;
   const picture = readme.match(aboutPicture)?.[0];
   if (!picture) return; // The About block is hidden or the cached README already has the link.
 
@@ -96,35 +133,57 @@ function linkAboutCard(about) {
   for (const theme of ["light", "dark"]) {
     const sourcePath = `assets/about-${theme}.svg`;
     const source = readFileSync(sourcePath, "utf8");
-    const row = [...source.matchAll(/<rect x="(\d+)" y="(\d+)" width="(\d+)" height="(\d+)"/g)].at(-1);
+    const row = [
+      ...source.matchAll(
+        /<rect x="(\d+)" y="(\d+)" width="(\d+)" height="(\d+)"/g,
+      ),
+    ].at(-1);
     const [, rowLeft, rowTop, rowWidth, rowHeight] = row.map(Number);
     const x = rowLeft + rowWidth - 34;
     const y = rowTop + rowHeight / 2;
-    const fill = [...source.matchAll(/<text[^>]* fill="(#[a-f\d]{6})"/gi)].at(-1)[1];
+    const fill = [...source.matchAll(/<text[^>]* fill="(#[a-f\d]{6})"/gi)].at(
+      -1,
+    )[1];
     const arrow = `<path d="M${x} ${y + 6}l12 -12m-8 0h8v8" fill="none" stroke="${fill}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
-    writeFileSync(sourcePath, source.replace(/<\/g><\/svg>$/, `${arrow}</g></svg>`));
+    writeFileSync(
+      sourcePath,
+      source.replace(/<\/g><\/svg>$/, `${arrow}</g></svg>`),
+    );
   }
 
-  const linkPicture = picture.replace(/alt="[^"]*"/, () => `alt="${escape(`${about.title}. ${item.label}`)}"`);
-  writeFileSync(readmePath, readme.replace(aboutPicture,
-    () => `<a href="${escape(url.href)}">${linkPicture}</a>`));
+  const linkPicture = picture.replace(
+    /alt="[^"]*"/,
+    () => `alt="${escape(`${about.title}. ${item.label}`)}"`,
+  );
+  writeFileSync(
+    readmePath,
+    readme.replace(
+      aboutPicture,
+      () => `<a href="${escape(url.href)}">${linkPicture}</a>`,
+    ),
+  );
 }
 
 const renderer = process.argv[2];
-if (!renderer) throw new Error("Pass the path to the Expressive Profile renderer.");
+if (!renderer)
+  throw new Error("Pass the path to the Expressive Profile renderer.");
 
 const profilePath = "profile.json";
 const original = readFileSync(profilePath, "utf8");
 const profile = JSON.parse(original);
-const useRecent = profile.projects.recent && !profile.hidden.includes("projects");
+const useRecent =
+  profile.projects.recent && !profile.hidden.includes("projects");
 if (useRecent) {
   profile.projects.source = "manual";
-  profile.projects.repos = recentProjects(profile.login.toLowerCase(), profile.projects.repos);
-  console.log(`Recent projects: ${profile.projects.repos.join(", ") || "none"}`);
+  profile.projects.repos = recentProjects(
+    profile.login.toLowerCase(),
+    profile.projects.repos,
+  );
 }
 
 try {
-  if (useRecent) writeFileSync(profilePath, `${JSON.stringify(profile, null, 2)}\n`);
+  if (useRecent)
+    writeFileSync(profilePath, `${JSON.stringify(profile, null, 2)}\n`);
   execFileSync(process.execPath, [renderer], { stdio: "inherit" });
   linkAboutCard(profile.about);
   if (useRecent) addProjectHeading(profile.projects.repos);
