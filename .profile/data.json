@@ -1,21 +1,21 @@
 {
- "key": "1986917b",
- "stars": 41,
- "contributions": 569,
+ "key": "e33920b6",
+ "stars": 42,
+ "contributions": 573,
  "repos": 59,
  "followers": 18,
  "languages": [
   [
    "JavaScript",
-   2954018
+   2917591
   ],
   [
    "TypeScript",
-   2003504
+   2002998
   ],
   [
    "CSS",
-   409394
+   408820
   ],
   [
    "HTML",
@@ -116,12 +116,12 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 30,
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 1,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 26,
   "longest": 42
  },
  "pins": [
@@ -176,7 +176,7 @@
    "url": "https://github.com/lakshmanbhukya/open-bot-avatars-api",
    "text": "Open-source bot avatar API with 47 designs, transparent PNGs, SVG support, repeatable seeds, and a live editor for colors, moods, and animation.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "TypeScript",
    "topics": [
     "avatar-api",
@@ -187,19 +187,17 @@
    ]
   },
   {
-   "name": "my-skills",
-   "url": "https://github.com/lakshmanbhukya/my-skills",
-   "text": "A collection of custom Agent skills and more",
+   "name": "Portfolio",
+   "url": "https://github.com/lakshmanbhukya/Portfolio",
+   "text": "Personal portfolio website built with a NeoBrutalist UI system, modular Vite architecture, Tailwind CSS, and integrated GitHub stats.",
    "fork": false,
-   "stars": 0,
-   "language": null,
+   "stars": 3,
+   "language": "HTML",
    "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-code-plugin",
-    "react",
-    "canvas-to-react",
-    "kombai"
+    "github-pages",
+    "html-css-javascript",
+    "neo-brutalism",
+    "portfolio-website"
    ]
   }
  ],
@@ -315,6 +313,21 @@
    "stars": 2,
    "language": "TypeScript",
    "topics": []
+  },
+  {
+   "name": "open-bot-avatars-api",
+   "url": "https://github.com/lakshmanbhukya/open-bot-avatars-api",
+   "text": "Open-source bot avatar API with 47 designs, transparent PNGs, SVG support, repeatable seeds, and a live editor for colors, moods, and animation.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "avatar-api",
+    "bot-avatar",
+    "nextjs",
+    "open-source",
+    "profile"
+   ]
   },
   {
    "name": "Cognizant_DN_5.0_Deep_Skilling",
@@ -479,21 +492,6 @@
    "stars": 1,
    "language": "JavaScript",
    "topics": []
-  },
-  {
-   "name": "open-bot-avatars-api",
-   "url": "https://github.com/lakshmanbhukya/open-bot-avatars-api",
-   "text": "Open-source bot avatar API with 47 designs, transparent PNGs, SVG support, repeatable seeds, and a live editor for colors, moods, and animation.",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": [
-    "avatar-api",
-    "bot-avatar",
-    "nextjs",
-    "open-source",
-    "profile"
-   ]
   },
   {
    "name": "leetcode-company-wise-problems",
