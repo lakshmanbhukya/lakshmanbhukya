@@ -1,5 +1,5 @@
 {
- "key": "c4144330",
+ "key": "bda97e71",
  "stars": 42,
  "contributions": 593,
  "repos": 59,
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
