@@ -6,7 +6,7 @@
 
 <a href="https://www.google.com/search?q=Hack-N-Go+MongoDB+AtlasMind+Lakshman+Bhukya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me. 2nd place at Hack-N-Go · Prometheus (solo)"></picture></a>
 
-<a href="https://github.com/lakshmanbhukya/AtlasMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-atlasmind-dark.svg"><img src="assets/project-atlasmind-light.svg" width="49%" alt="AtlasMind"></picture></a>&nbsp;<a href="https://github.com/lakshmanbhukya/open-bot-avatars-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-open-bot-avatars-api-dark.svg"><img src="assets/project-open-bot-avatars-api-light.svg" width="49%" alt="open-bot-avatars-api"></picture></a>
+<a href="https://github.com/lakshmanbhukya/your-dairy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-your-dairy-dark.svg"><img src="assets/project-your-dairy-light.svg" width="49%" alt="your-dairy"></picture></a>&nbsp;<a href="https://github.com/lakshmanbhukya/AtlasMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-atlasmind-dark.svg"><img src="assets/project-atlasmind-light.svg" width="49%" alt="AtlasMind"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
