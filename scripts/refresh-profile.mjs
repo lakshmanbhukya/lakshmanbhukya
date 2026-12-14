@@ -183,6 +183,10 @@ if (!renderer)
 const profilePath = "profile.json";
 const original = readFileSync(profilePath, "utf8");
 const profile = JSON.parse(original);
+const { name, bio } = githubJson([`users/${profile.login}`]);
+profile.hero.name = name?.trim() || profile.hero.name;
+profile.hero.subtitle = bio?.replace(/\s+/g, " ").trim() || profile.hero.subtitle;
+
 const useRecent =
   profile.projects.recent && !profile.hidden.includes("projects");
 if (useRecent) {
@@ -194,9 +198,16 @@ if (useRecent) {
 }
 
 try {
-  if (useRecent)
-    writeFileSync(profilePath, `${JSON.stringify(profile, null, 2)}\n`);
+  writeFileSync(profilePath, `${JSON.stringify(profile, null, 2)}\n`);
   execFileSync(process.execPath, [renderer], { stdio: "inherit" });
+  // The renderer silently substitutes a placeholder when GitHub's photo fetch fails.
+  if (!profile.hidden.includes("hero")) {
+    for (const theme of ["light", "dark"]) {
+      const hero = readFileSync(`assets/hero-${theme}.svg`, "utf8");
+      if (!hero.includes('<image href="data:image/'))
+        throw new Error("Missing GitHub avatar. Skipping publication.");
+    }
+  }
   compactCards(profile.socials);
   linkAboutCard(profile.about);
   if (profile.hidden.includes("stack")) {
@@ -204,5 +215,5 @@ try {
     rmSync("assets/stack-dark.svg", { force: true });
   }
 } finally {
-  if (useRecent) writeFileSync(profilePath, original);
+  writeFileSync(profilePath, original);
 }
