@@ -1,5 +1,5 @@
 {
- "key": "75da15d",
+ "key": "ac7582bc",
  "stars": 42,
  "contributions": 673,
  "repos": 61,
@@ -138,9 +138,13 @@
    {
     "c": 4,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
