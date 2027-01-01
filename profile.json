@@ -117,6 +117,7 @@
     "items": [
       {
         "icon": "brand:linkedin",
+        "githubField": "linkedin",
         "url": "https://linkedin.com/in/lakshmanbhukya"
       },
       {
@@ -133,7 +134,14 @@
       {
         "icon": "language",
         "label": "Portfolio",
+        "githubField": "blog",
         "url": "https://lakshmanbhukya.me/",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "Medium",
+        "githubField": "medium",
         "style": "tonal"
       },
       {

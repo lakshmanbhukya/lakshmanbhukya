@@ -1,5 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
+import { syncProfile } from "./sync-profile.mjs";
 
 function githubJson(args) {
   return JSON.parse(
@@ -183,9 +184,8 @@ if (!renderer)
 const profilePath = "profile.json";
 const original = readFileSync(profilePath, "utf8");
 const profile = JSON.parse(original);
-const { name, bio } = githubJson([`users/${profile.login}`]);
-profile.hero.name = name?.trim() || profile.hero.name;
-profile.hero.subtitle = bio?.replace(/\s+/g, " ").trim() || profile.hero.subtitle;
+const userPath = `users/${profile.login}`;
+syncProfile(profile, githubJson([userPath]), githubJson([`${userPath}/social_accounts`]));
 
 const useRecent =
   profile.projects.recent && !profile.hidden.includes("projects");
