@@ -9,7 +9,8 @@ on:
     paths:
       - profile.json
       - .profile/icons.json
-      - scripts/refresh-profile.mjs
+      - scripts/*.mjs
+      - tests/*.mjs
       - .github/workflows/expressive-profile.yml
 
 permissions:
@@ -23,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Test profile sync
+        run: node --test tests/*.mjs
       - name: Render profile
         env:
           GH_TOKEN: ${{ github.token }}
